@@ -21,7 +21,6 @@ export const AuthApi = createApi({
         body: userData,
       }),
     }),
-
     verifyRegisterOtp: builder.mutation({
       query: (verifyData) => ({
         url: "/api/user/verify-otp",

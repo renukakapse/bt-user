@@ -9,7 +9,6 @@ export const paymentApi = createApi({
     credentials: "include",
   }),
   endpoints: (builder) => ({
-
     verifyPayment: builder.mutation({
       query: (paymentData) => ({
         url: "/api/user/payment/verify",
